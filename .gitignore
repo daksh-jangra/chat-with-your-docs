@@ -1,0 +1,14 @@
+# Secrets — NEVER commit your real API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local vector database (gets regenerated from your docs)
+chroma_db/
+
+# Uploaded files
+uploads/
